@@ -1,34 +1,51 @@
-## Job tracker run 2026-12-02T15:53:11+00:00
+## Job tracker run 2026-12-03T01:34:53+00:00
 
-Companies OK: **133** · failed: **117** · new roles: **28**
+Companies OK: **108** · failed: **142** · new roles: **45**
 
 | Company | Role | Location | Family |
 |---|---|---|---|
-| Collins Aerospace | [Industrial Engineer I (Onsite)](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-AZ-TUCSON-801--1151-E-Hermans-Rd--BLDG-801-External-Site/Industrial-Engineer-I--Onsite-_01871261) | US-AZ-TUCSON-801 ~ 1151 E Hermans Rd ~ BLDG 801 (External Si | Industrial Engineer |
-| RTX | [Industrial Engineer I (Onsite)](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-AZ-TUCSON-801--1151-E-Hermans-Rd--BLDG-801-External-Site/Industrial-Engineer-I--Onsite-_01871261) | US-AZ-TUCSON-801 ~ 1151 E Hermans Rd ~ BLDG 801 (External Si | Industrial Engineer |
-| American Axle & Manufacturing | [Manufacturing Engineer](https://careers.dauch.com/en/job/newton/manufacturing-engineer/44944/104085276912) | Newton, NC | Manufacturing Engineer |
-| GKN Automotive | [Manufacturing Engineer](https://careers.dauch.com/en/job/newton/manufacturing-engineer/44944/104085276912) | Newton, NC | Manufacturing Engineer |
-| Johnson Controls | [Manufacturing Engineer](https://jci.wd5.myworkdayjobs.com/JCI/job/Salem-Virginia-United-States-of-America/Manufacturing-Engineer_WD30286245) | Salem-Virginia-United States of America | Manufacturing Engineer |
-| L3Harris Technologies | [Electrical Manufacturing Engineer](https://careers.l3harris.com/en/job/ashburn/electrical-manufacturing-engineer/4832/104059260016) | Ashburn, VA | Manufacturing Engineer |
-| Cardinal Health | [Sr Process Engineer](https://cardinalhealth.wd1.myworkdayjobs.com/EXT/job/MA-Chicopee/Sr-Process-Engineer_20192132) | MA-Chicopee, United States of America | Process Engineer |
-| Lockheed Martin | [Material & Process Engineering Mgr - L5](https://lockheedmartin.eightfold.ai/careers/job/996478249356) | Grand Prairie, TX | Process Engineer |
-| nVent | [Lean Specialist](https://nvent.wd5.myworkdayjobs.com/nVent/job/Anoka-MN-US/Lean-Specialist_R24777) | Anoka, MN, US | Operational Excellence / Lean Engineer |
-| Collins Aerospace | [Senior Quality Engineer (Onsite)](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-NC-ASHEVILLE-330--330-Pratt-Whitney-Blvd--PRATT-WHITNEY/Senior-Quality-Engineer--Onsite-_01892239) | US-NC-ASHEVILLE-330 ~ 330 Pratt Whitney Blvd ~ PRATT WHITNEY | Quality Engineer |
-| Eli Lilly and Company | [Senior Principal Quality Engineer](https://lilly.wd115.myworkdayjobs.com/LLY/job/US-Richmond-VA/Senior-Principal-Quality-Engineer_R-116452-1) | US, Richmond VA | Quality Engineer |
-| Lear Corporation | [Quality Engineer LP](https://jobs.lear.com/job/Kenitra-Quality-Engineer-LP-14000/1462591933/) | Kenitra, MA, 14000 | Quality Engineer |
-| Lockheed Martin | [Quality Engineer Asc - Early Career](https://lockheedmartin.eightfold.ai/careers/job/996478170113) | Fort Worth, TX | Quality Engineer |
-| Medtronic | [Quality Engineer II - CST - Memphis, TN (Onsite)](https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Memphis-Tennessee-United-States-of-America/Quality-Engineer-II---CST---Memphis--TN--Onsite-_R83207) | Memphis, Tennessee, United States of America | Quality Engineer |
-| RTX | [Senior Quality Engineer (Onsite)](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-NC-ASHEVILLE-330--330-Pratt-Whitney-Blvd--PRATT-WHITNEY/Senior-Quality-Engineer--Onsite-_01892239) | US-NC-ASHEVILLE-330 ~ 330 Pratt Whitney Blvd ~ PRATT WHITNEY | Quality Engineer |
-| Regal Rexnord | [Quality Engineer II](https://regalrexnord.wd1.myworkdayjobs.com/Careers/job/West-Chester-Pennsylvania-United-States/Quality-Engineer-II_R26_05437) | West Chester, Pennsylvania, United States | Quality Engineer |
-| L3Harris Technologies | [Lead, Supplier Quality Engineer, Supplier Quality Auditor](https://careers.l3harris.com/en/job/united-states/lead-supplier-quality-engineer-supplier-quality-auditor/4832/104059259872) | Remote | Supplier Quality Engineer |
-| MicroVention | [Engineer 3 - Supplier Quality](https://careers.terumobct.com/job/Lakewood-Engineer-3-Supplier-Quality-CO-80123/1455055800/) | Lakewood, CO, US | Supplier Quality Engineer |
-| PCI Pharma Services | [Validation Engineer](https://pciservices.wd1.myworkdayjobs.com/External/job/Rockford-IL-USA/Validation-Engineer_JR120907) | Rockford, IL, USA; Philadelphia, PA, USA; USA_IL_Assembly Dr | Validation Engineer |
-| PCI Pharma Services | [Validation Engineer](https://pciservices.wd1.myworkdayjobs.com/External/job/Rockford-IL-USA/Validation-Engineer_JR120905) | Rockford, IL, USA | Validation Engineer |
-| Abbott | [Senior Capital Project Engineer - Columbus, OH](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Ohio---Columbus/Senior-Capital-Project-Engineer---Columbus--OH_31168898-1) | United States - Ohio - Columbus | Manufacturing Project Engineer |
-| L3Harris Technologies | [Specialist, Project Engineering](https://careers.l3harris.com/en/job/canoga-park/specialist-project-engineering/4832/104059259296) | Canoga Park, CA | Manufacturing Project Engineer |
-| L3Harris Technologies | [Project Engineer/Operations Program Manager](https://careers.l3harris.com/en/job/palm-bay/project-engineer-operations-program-manager/4832/104085440944) | Palm Bay, Brevard, FL | Manufacturing Project Engineer |
-| Lockheed Martin | [Project Engineer Stf - E4](https://lockheedmartin.eightfold.ai/careers/job/996478255364) | Orlando, FL | Manufacturing Project Engineer |
-| Lockheed Martin | [Project Engineer Stf - E4](https://lockheedmartin.eightfold.ai/careers/job/996478246347) | Orlando, FL | Manufacturing Project Engineer |
-| Regeneron Pharmaceuticals | [Senior Facilities Project Engineer](https://regeneron.wd1.myworkdayjobs.com/Careers/job/Saratoga-Springs/Senior-Facilities-Project-Engineer_R53406) | Saratoga Springs, United States of America | Manufacturing Project Engineer |
-| KLA Corporation | [Operations NPI Manufacturing Design Engineering Manager](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Operations-NPI-Manufacturing-Design-Engineering-Manager_2643989) | Milpitas, CA | Advanced Manufacturing / NPI Engineer |
-| Medtronic | [Product Engineer I - AiBLE CST - Remote within USA](https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Lafayette-Colorado-United-States-of-America/Product-Engineer-I---AiBLE-CST---Remote-within-USA_R82125-1) | Lafayette, Colorado, United States of America | Product / DFM Engineer |
+| Intuitive Surgical | [Industrial Engineer 3](https://jobs.smartrecruiters.com/Intuitive/744000164859199) | Peachtree Corners, GA, US | Industrial Engineer |
+| Lockheed Martin | [Industrial Engineer Senior - Level 3](https://lockheedmartin.eightfold.ai/careers/job/996478129838) | Fort Worth, TX | Industrial Engineer |
+| Northrop Grumman | [Propulsion Systems Industrial Engineer 3/4](https://ngc.eightfold.ai/careers/job/1340075669149) | United States-Maryland-Elkton | Industrial Engineer |
+| Robert Bosch | [Manufacturing Industrial Engineer](https://jobs.smartrecruiters.com/BoschGroup/744000164834199) | Grand Rapids, MI, US | Industrial Engineer |
+| Siemens USA | [Senior Industrial Engineer](https://jobs.siemens.com/en_US/externaljobs/JobDetail/529708) | Pendergrass , Georgia , United States of America | Industrial Engineer |
+| Applied Materials | [Manufacturing Engineer II (E2) , 2nd Shift/ Night Shift Weekend Rotation](https://careers.appliedmaterials.com/careers/job/790319834122) | Austin,TX | Manufacturing Engineer |
+| Emerson | [Senior Manufacturing Engineer](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014429) | Chanhassen, MN, United States | Manufacturing Engineer |
+| Intuitive Surgical | [Senior Manufacturing Engineer](https://jobs.smartrecruiters.com/Intuitive/744000164889209) | Sunnyvale, CA, US | Manufacturing Engineer |
+| L3Harris Technologies | [Specialist Manufacturing Engineer](https://careers.l3harris.com/en/job/salt-lake-city/specialist-manufacturing-engineer/4832/104095115120) | Salt Lake City, UT | Manufacturing Engineer |
+| L3Harris Technologies | [Specialist, Manufacturing Engineer 1](https://careers.l3harris.com/en/job/salt-lake-city/specialist-manufacturing-engineer-1/4832/104093956096) | Salt Lake City, UT | Manufacturing Engineer |
+| Lockheed Martin | [Manufacturing Engineer - E2](https://lockheedmartin.eightfold.ai/careers/job/996478040548) | Fort Worth, TX | Manufacturing Engineer |
+| Northrop Grumman | [Associate/Manufacturing Engineer Level 1/2](https://ngc.eightfold.ai/careers/job/1340075667897) | United States-Utah-Clearfield | Manufacturing Engineer |
+| Northrop Grumman | [2026 Associate Energetics Manufacturing Engineer/ Energetics Manufacturing Engineer - Magna UT](https://ngc.eightfold.ai/careers/job/1340075647052) | United States-Utah-Magna | Manufacturing Engineer |
+| Northrop Grumman | [Principal/ Tool Manufacturing Engineer - Level 2 or 3](https://ngc.eightfold.ai/careers/job/1340075667693) | United States-Utah-Corinne | Manufacturing Engineer |
+| Northrop Grumman | [Sr. Principal/ Principal Tool Manufacturing Engineer - Level 3 or 4](https://ngc.eightfold.ai/careers/job/1340075667967) | United States-Utah-Corinne | Manufacturing Engineer |
+| Wabtec | [Manufacturing Engineer](https://jobs.smartrecruiters.com/Wabtec/3743990017187096) | Kansas City, MO, US | Manufacturing Engineer |
+| ZF Group | [Manufacturing Engineer](https://jobs.zf.com/job/Gray-Court-Manufacturing-Engineer-SC/1462759733/) | Gray Court, SC, US | Manufacturing Engineer |
+| Baxter International | [Process Engineer I, Manufacturing](https://baxter.wd1.myworkdayjobs.com/baxter/job/Guayama-Puerto-Rico/Process-Engineer-I--Manufacturing_JR-213636) | Guayama, Puerto Rico | Process Engineer |
+| Texas Instruments | [Plasma Process Engineer (DMOS5- Dallas)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020459) | Dallas, TX, United States | Process Engineer |
+| RTX | [Continuous Improvement Specialist - CORE Operating System (Onsite)](https://careers.rtx.com/global/en/job/01873255) | melbourne, Florida, United States of America | Continuous Improvement Engineer |
+| Tenneco | [OS&CI Manager, Supply Chain Management](https://jobs.tenneco.com/job/Northville-OS&CI-Manager%2C-Supply-Chain-Management-MI/1455175900/) | Northville, MI, US | Continuous Improvement Engineer |
+| Stryker | [Operational Excellence Analyst](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Irvine-California/Operational-Excellence-Analyst_R577981) | Irvine, California | Operational Excellence / Lean Engineer |
+| Becton, Dickinson and Company (BD) | [Quality Engineer](https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-NE---Columbus-East/Quality-Engineer_R-554210-1) | USA NE - Columbus (East) | Quality Engineer |
+| Boston Scientific | [Quality Engineer](https://jobs.bostonscientific.com/job/Arden-Hills-Quality-Engineer-MN-55112/1455261400/) | Arden Hills, MN, US, 55112 | Quality Engineer |
+| Cummins | [Quality Engineer](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2443166) | Oshkosh, WI, United States | Quality Engineer |
+| Lockheed Martin | [Quality Engineer - E2](https://lockheedmartin.eightfold.ai/careers/job/996478269503) | Courtland, AL | Quality Engineer |
+| Lockheed Martin | [Quality Engineering Asc Mgr - L4](https://lockheedmartin.eightfold.ai/careers/job/996477892726) | Lufkin, TX | Quality Engineer |
+| Northrop Grumman | [2027 Associate Quality Engineer - Baltimore MD](https://ngc.eightfold.ai/careers/job/1340075668926) | United States-Maryland-Baltimore | Quality Engineer |
+| Northrop Grumman | [Manager Quality Engineering 2](https://ngc.eightfold.ai/careers/job/1340075668048) | United States-California-Sunnyvale | Quality Engineer |
+| Becton, Dickinson and Company (BD) | [Supplier Quality Engineer](https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-NE---Columbus-East/Supplier-Quality-Engineer_R-561208-1) | USA NE - Columbus (East) | Supplier Quality Engineer |
+| Emerson | [Supplier Quality Engineer](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014914) | Mansfield, MA, United States | Supplier Quality Engineer |
+| Northrop Grumman | [Supplier Quality Analyst](https://ngc.eightfold.ai/careers/job/1340075672465) | United States-Minnesota-Plymouth | Supplier Quality Engineer |
+| Honeywell | [Verification & Validation Engineer II](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/162250) | Duluth, GA, United States | Validation Engineer |
+| Honeywell Aerospace | [Verification & Validation Engineer II](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/162250) | Duluth, GA, United States | Validation Engineer |
+| RTX | [Test & Validation Engineer II](https://careers.rtx.com/global/en/job/01860273) | forest, Mississippi, United States of America | Validation Engineer |
+| Texas Instruments | [Validation Engineer](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020617) | Dallas, TX, United States | Validation Engineer |
+| International Motors (formerly Navistar) | [Project Engineer - TRATON R&D US, LLC](https://careers.international.com/jobs/60625) | Lisle, Illinois | Manufacturing Project Engineer |
+| L3Harris Technologies | [Senior Specialist, Project Engineering](https://careers.l3harris.com/en/job/huntsville/senior-specialist-project-engineering/4832/104093956032) | Huntsville, AL | Manufacturing Project Engineer |
+| RTX | [Senior Principal Project Engineer - Test Engineering (Onsite)](https://careers.rtx.com/global/en/job/01869078) | cedar rapids, Iowa, United States of America | Manufacturing Project Engineer |
+| The Sherwin-Williams Company | [Project Engineer II](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2629708) | Garland, TX, United States | Manufacturing Project Engineer |
+| Dow | [Quality Production Analyst](https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Croydon-PA-USA/Quality-Production-Analyst_R2069301-1) | Croydon (PA, USA) | Manufacturing Data / Operations Analyst |
+| GlobalFoundries | [Advanced Manufacturing Equipment Engineer (2027 New College Graduate)](https://careers.gf.com/careers/job/563980770506474) | Malta, New York, United States of America | Advanced Manufacturing / NPI Engineer |
+| Qualcomm | [Staff Advanced Packaging Engineer](https://careers.qualcomm.com/careers/job/446722452589) | San Diego, California, United States of America | Packaging Engineer |
+| Lam Research | [Product Engineer 3](https://careers.lamresearch.com/careers/job/1099556786945) | US-CA-Fremont (1003) | Product / DFM Engineer |
+| Solventum | [Senior Product Engineer](https://healthcare.wd1.myworkdayjobs.com/Search/job/US-Minnesota-Eagan/Senior-Product-Engineer_R01135583) | US, Minnesota, Eagan; USA, Texas, San Antonio, United States | Product / DFM Engineer |
