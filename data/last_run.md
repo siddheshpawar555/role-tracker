@@ -1,26 +1,27 @@
-## Job tracker run 2026-12-05T04:43:14+00:00
+## Job tracker run 2026-12-05T21:29:39+00:00
 
-Companies OK: **156** · failed: **94** · new roles: **20**
+Companies OK: **153** · failed: **97** · new roles: **21**
 
 | Company | Role | Location | Family |
 |---|---|---|---|
-| Micron Technology | [Principal Engineer, HIG HBM PSE - Industrial Engineering](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Principal-Engineer--HIG-HBM-PSE---Industrial-Engineering_JR119363-1) | Boise, ID - Main Site | Industrial Engineer |
-| Flex | [Manufacturing Engineer](https://flextronics.wd1.myworkdayjobs.com/Careers/job/USA-CA-Milpitas/Manufacturing-Engineer_WD235051) | USA, CA, Milpitas | Manufacturing Engineer |
-| Honda | [Principal Manufacturing Engineer, Paint](https://careers.honda.com/us/en/job/12015) | 24000 Honda Pkwy, Marysville, Ohio, United States | Manufacturing Engineer |
-| Johnson Controls | [Manufacturing Engineer](https://jci.wd5.myworkdayjobs.com/JCI/job/Burlington-Massachusetts-United-States-of-America/Manufacturing-Engineer_WD30286272) | Burlington-Massachusetts-United States of America | Manufacturing Engineer |
-| Lockheed Martin | [Manufacturing Engineering Mgr - L5](https://lockheedmartin.eightfold.ai/careers/job/996478264728) | Marietta, GA | Manufacturing Engineer |
-| Stryker | [Senior Manufacturing Engineer](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Flower-Mound-Texas/Senior-Manufacturing-Engineer_R577688) | Flower Mound, Texas | Manufacturing Engineer |
-| Stryker | [Senior Manufacturing Engineer](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Salt-Lake-City-Utah/Senior-Manufacturing-Engineer_R578331) | Salt Lake City, Utah | Manufacturing Engineer |
-| Applied Materials | [Process Engineer- FIB](https://careers.appliedmaterials.com/careers/job/790319900462) | Santa Clara,CA | Process Engineer |
-| Lockheed Martin | [Material & Process Engineering Mgr - L5](https://lockheedmartin.eightfold.ai/careers/job/996478089041) | Fort Worth, TX | Process Engineer |
-| PACCAR | [Continuous Improvement Program Manager](https://jobs.paccar.com/job/Renton-Continuous-Improvement-Program-Manager-WA-98055/1463635633/) | Renton, WA, US, 98055 | Continuous Improvement Engineer |
-| Honeywell | [Operational Excellence Field Service Manager](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/162604) | Raleigh, NC, United States | Operational Excellence / Lean Engineer |
-| Honeywell Aerospace | [Operational Excellence Field Service Manager](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/162604) | Raleigh, NC, United States | Operational Excellence / Lean Engineer |
-| Ford Motor Company | [Paint Quality Engineer](https://www.careers.ford.com/en/job/dearborn/paint-quality-engineer/48560/100171303360) | Dearborn, MI | Quality Engineer |
-| Medtronic | [Quality Engineer I - Brooklyn Center, MN](https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Brooklyn-Center-Minnesota-United-States-of-America/Quality-Engineer-I---Brooklyn-Center--MN_R82558-1) | Brooklyn Center, Minnesota, United States of America | Quality Engineer |
-| Boston Scientific | [Supplier Quality Engineer II](https://jobs.bostonscientific.com/job/Spencer-Supplier-Quality-Engineer-II-IN-47460/1456170300/) | Spencer, IN, US, 47460 | Supplier Quality Engineer |
-| Northrop Grumman | [Sr Principal Engineer Supplier Quality (Marietta - GA)](https://ngc.eightfold.ai/careers/job/1340075693408) | United States-Georgia-Marietta | Supplier Quality Engineer |
-| L3Harris Technologies | [Senior Specialist, Project Engineering](https://careers.l3harris.com/en/job/palm-bay/senior-specialist-project-engineering/4832/104196599392) | Palm Bay, Brevard, FL | Manufacturing Project Engineer |
-| L3Harris Technologies | [Lead, Project Engineering](https://careers.l3harris.com/en/job/rochester/lead-project-engineering/4832/104196599712) | Rochester, NY | Manufacturing Project Engineer |
-| Northrop Grumman | [Systems Engineer - Project Engineering (Level 2 or Level 3)](https://ngc.eightfold.ai/careers/job/1340075375522) | United States-California-Redondo Beach | Manufacturing Project Engineer |
-| Broadcom | [NPI Product Engineer](https://broadcom.wd1.myworkdayjobs.com/External_Career/job/USA-CA-San-Jose-Innovation-Drive/NPI-Product-Engineer_R028002) | USA-CA San Jose Innovation Drive; USA-California-San Jose-13 | Advanced Manufacturing / NPI Engineer |
+| Entegris | [Engineer II, Manufacturing Engineering, Advanced Packaging](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Colorado-Springs-CO/Engineer-II--Manufacturing-Engineering--Advanced-Packaging_REQ-16300-1) | Colorado Springs, CO | Manufacturing Engineer |
+| Illinois Tool Works (ITW) | [Manufacturing Engineer](https://careers.itw.com/us/en/job/JR10754) | Bartlett, Illinois, United States of America | Manufacturing Engineer |
+| Magna International | [Manufacturing Engineer](https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Mesa-Arizona-US/Manufacturing-Engineer_R00272130) | Mesa, Arizona, US | Manufacturing Engineer |
+| Illinois Tool Works (ITW) | [Senior Process Engineer - Plastic Extrusion Expertise Required](https://careers.itw.com/us/en/job/JR9539) | Itasca, Illinois, United States of America | Process Engineer |
+| Trane Technologies | [Continuous Improvement/Change Agent - 1st shift](https://careers.tranetechnologies.com/global/en/job/92602157) | Grand Rapids, Michigan, United States of America | Continuous Improvement Engineer |
+| Baxter International | [Senior Design Quality Engineer (Malta based)](https://baxter.wd1.myworkdayjobs.com/baxter/job/Rome-Italy/Senior-Design-Quality-Engineer--Malta-based-_JR-214303-1) | 2 Locations | Quality Engineer |
+| Baxter International | [Senior Design Quality Engineer (Malta based)](https://baxter.wd1.myworkdayjobs.com/baxter/job/Madrid-Madrid/Senior-Design-Quality-Engineer--Malta-based-_JR-214302-1) | 2 Locations | Quality Engineer |
+| Illinois Tool Works (ITW) | [Quality Engineer](https://careers.itw.com/us/en/job/JR10086) | Chicago Heights, Illinois, United States of America | Quality Engineer |
+| Illinois Tool Works (ITW) | [Customer Quality Engineer](https://careers.itw.com/us/en/job/JR9185) | Elgin, Illinois, United States of America | Quality Engineer |
+| Baxter International | [Associate Supplier Quality, EMEA](https://baxter.wd1.myworkdayjobs.com/baxter/job/Roma/Associate-Supplier-Quality--EMEA_JR-214022-1) | Roma | Supplier Quality Engineer |
+| Collins Aerospace | [Program Supplier Quality Engineer II](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-AZ-TUCSON-807--1151-E-Hermans-Rd--BLDG-807/Program-Supplier-Quality-Engineer-II_01893351-1) | US-AZ-TUCSON-807 ~ 1151 E Hermans Rd ~ BLDG 807 | Supplier Quality Engineer |
+| Magna International | [Supplier Quality Engineer](https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Mesa-Arizona-US/Supplier-Quality-Engineer_R00272345-1) | Mesa, Arizona, US | Supplier Quality Engineer |
+| RTX | [Program Supplier Quality Engineer II](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-AZ-TUCSON-807--1151-E-Hermans-Rd--BLDG-807/Program-Supplier-Quality-Engineer-II_01893351-1) | US-AZ-TUCSON-807 ~ 1151 E Hermans Rd ~ BLDG 807 | Supplier Quality Engineer |
+| ABB | [Robotics Paint Mechanical Project Engineer](https://careers.abb/global/en/job/JR00039797) | Auburn Hills, Michigan, United States of America | Manufacturing Project Engineer |
+| ABB | [QCS Project Engineer](https://careers.abb/global/en/job/JR00044843) | Westerville, Ohio, United States of America | Manufacturing Project Engineer |
+| ABB | [Associate Hardware Project Engineer](https://careers.abb/global/en/job/JR00049147) | Cleveland, Ohio, United States of America | Manufacturing Project Engineer |
+| ABB | [Project Engineer - Automation](https://careers.abb/global/en/job/JR00050999) | Cleveland, Ohio, United States of America | Manufacturing Project Engineer |
+| Trane Technologies | [HVAC Project Engineer](https://careers.tranetechnologies.com/global/en/job/JR-9094) | Milwaukee, Wisconsin, United States of America | Manufacturing Project Engineer |
+| Illinois Tool Works (ITW) | [Product Engineer](https://careers.itw.com/us/en/job/JR11535) | Elgin, Illinois, United States of America | Product / DFM Engineer |
+| Samsung Austin Semiconductor | [Foundry Product Engineer](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/12100-Samsung-Blvd-Austin-TX-USA/Staff-Foundry-Product-Engineer_R120811) | 12100 Samsung Blvd, Austin, TX, USA | Product / DFM Engineer |
+| Siemens USA | [Product Engineering Manager](https://jobs.siemens.com/en_US/externaljobs/JobDetail/531582) | Grand Prairie , Texas , United States of America | Product / DFM Engineer |
