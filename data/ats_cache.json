@@ -2,16 +2,21 @@
  "10": {
   "careers_url": "https://www.bmwgroup.jobs/us/en.html",
   "config": null,
-  "discovered": "2026-12-09T00:20:31+00:00",
+  "discovered": "2026-12-10T04:36:12+00:00",
   "fails": 0,
   "note": "careers page unreachable"
  },
  "100": {
   "careers_url": "https://www.envistaco.com/careers",
-  "config": null,
-  "discovered": "2026-12-09T00:53:07+00:00",
+  "config": {
+   "host": "envista.wd1.myworkdayjobs.com",
+   "site": "envistacareers",
+   "tenant": "envista",
+   "type": "workday"
+  },
+  "discovered": "2026-12-10T05:08:44+00:00",
   "fails": 0,
-  "note": "no supported platform found"
+  "note": "found on https://careers.envistaco.com/"
  },
  "101": {
   "careers_url": "https://www.bausch.com/careers/",
@@ -26,14 +31,14 @@
  "103": {
   "careers_url": "https://www.revvity.com/careers",
   "config": null,
-  "discovered": "2026-12-09T00:52:42+00:00",
+  "discovered": "2026-12-10T05:09:21+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
  "104": {
   "careers_url": "https://www.bio-rad.com/en-us/corporate/careers",
   "config": null,
-  "discovered": "2026-12-09T00:52:56+00:00",
+  "discovered": "2026-12-10T05:09:36+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
@@ -45,8 +50,8 @@
    "tenant": "danaher",
    "type": "workday"
   },
-  "discovered": "2026-12-07T05:05:37+00:00",
-  "fails": 1,
+  "discovered": "2026-12-10T05:09:48+00:00",
+  "fails": 0,
   "note": "found on https://jobs.danaher.com/global/en/beckman-coulter-diagnostics"
  },
  "106": {
@@ -85,7 +90,7 @@
  "11": {
   "careers_url": "https://www.mbusi.com/careers",
   "config": null,
-  "discovered": "2026-12-09T00:26:56+00:00",
+  "discovered": "2026-12-10T04:42:11+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
@@ -116,7 +121,7 @@
  "113": {
   "careers_url": "https://careers.abbvie.com/",
   "config": null,
-  "discovered": "2026-12-09T00:56:25+00:00",
+  "discovered": "2026-12-10T05:14:43+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
@@ -128,8 +133,8 @@
    "tenant": "bristolmyerssquibb",
    "type": "workday"
   },
-  "discovered": "2026-12-07T05:06:10+00:00",
-  "fails": 1,
+  "discovered": "2026-12-10T05:12:58+00:00",
+  "fails": 0,
   "note": "found on https://careers.bms.com/"
  },
  "115": {
@@ -140,7 +145,7 @@
    "tenant": "amgen",
    "type": "workday"
   },
-  "discovered": "2026-12-07T05:05:53+00:00",
+  "discovered": "2026-12-10T05:13:41+00:00",
   "fails": 1,
   "note": "found on https://careers.amgen.com/en"
  },
@@ -210,21 +215,21 @@
  "121": {
   "careers_url": "https://www.boehringer-ingelheim.com/us/careers",
   "config": null,
-  "discovered": "2026-12-09T00:56:36+00:00",
+  "discovered": "2026-12-10T05:12:51+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
  "122": {
   "careers_url": "https://www.novonordisk-us.com/careers.html",
   "config": null,
-  "discovered": "2026-12-09T00:57:47+00:00",
+  "discovered": "2026-12-10T05:15:45+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
  "124": {
   "careers_url": "https://www.bayer.com/en/careers",
   "config": null,
-  "discovered": "2026-12-09T00:56:52+00:00",
+  "discovered": "2026-12-10T05:13:34+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
@@ -248,7 +253,7 @@
    "tenant": "biibhr",
    "type": "workday"
   },
-  "discovered": "2026-12-09T00:58:01+00:00",
+  "discovered": "2026-12-10T05:16:26+00:00",
   "fails": 1,
   "note": "found on https://www.biogen.com/careers.html"
  },
@@ -260,9 +265,9 @@
    "tenant": "regeneron",
    "type": "workday"
   },
-  "discovered": "2026-12-08T03:50:24+00:00",
-  "fails": 1,
-  "note": "found on https://careers.regeneron.com/en/jobs/r51298/external-manufacturing-specialist-drug-product/"
+  "discovered": "2026-12-10T05:16:01+00:00",
+  "fails": 0,
+  "note": "found on https://careers.regeneron.com/en/jobs/r53612/maximo-eam-platform-lead/"
  },
  "129": {
   "careers_url": "https://www.modernatx.com/careers",
@@ -279,7 +284,7 @@
  "13": {
   "careers_url": "https://www.kiageorgia.com/careers",
   "config": null,
-  "discovered": "2026-12-09T00:25:14+00:00",
+  "discovered": "2026-12-10T04:40:33+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
@@ -331,7 +336,7 @@
  "134": {
   "careers_url": "https://www.lonza.com/careers",
   "config": null,
-  "discovered": "2026-12-09T00:58:16+00:00",
+  "discovered": "2026-12-10T05:16:40+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
@@ -343,7 +348,7 @@
    "tenant": "fujifilm",
    "type": "workday"
   },
-  "discovered": "2026-12-09T00:58:23+00:00",
+  "discovered": "2026-12-10T05:16:48+00:00",
   "fails": 1,
   "note": "found on https://fujifilmbiotechnologies.fujifilm.com/careers/"
  },
@@ -353,7 +358,7 @@
    "host": "career4.successfactors.com",
    "type": "successfactors"
   },
-  "discovered": "2026-12-09T00:58:31+00:00",
+  "discovered": "2026-12-10T05:16:47+00:00",
   "fails": 1,
   "note": "found on https://career4.successfactors.com/career?company=charlesrivP&site=&lang=en_US&requestParams=&jobPipeline=Direct&clientId=jobs2web&navBarLevel=MY_PROFILE&_s.crb=2TCqr9QHZPM%2BlCjNnoPBse8wzdwPXaWnbnf3s6fabEg%3D"
  },
@@ -365,7 +370,7 @@
    "tenant": "resilience",
    "type": "workday"
   },
-  "discovered": "2026-12-09T00:58:31+00:00",
+  "discovered": "2026-12-10T05:16:54+00:00",
   "fails": 0,
   "note": "found on https://resilience.com/careers"
  },
@@ -377,7 +382,7 @@
    "tenant": "pciservices",
    "type": "workday"
   },
-  "discovered": "2026-12-08T03:51:08+00:00",
+  "discovered": "2026-12-10T05:17:13+00:00",
   "fails": 1,
   "note": "found on https://pciservices.wd1.myworkdayjobs.com/External"
  },
@@ -394,7 +399,7 @@
  "14": {
   "careers_url": "https://www.volvocars.com/us/careers/",
   "config": null,
-  "discovered": "2026-12-09T00:24:59+00:00",
+  "discovered": "2026-12-10T04:40:18+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
@@ -406,8 +411,8 @@
    "tenant": "siegfried",
    "type": "workday"
   },
-  "discovered": "2026-12-08T03:52:12+00:00",
-  "fails": 0,
+  "discovered": "2026-12-10T05:18:09+00:00",
+  "fails": 1,
   "note": "found on https://www.siegfried.ch/careers/"
  },
  "141": {
@@ -424,7 +429,7 @@
  "142": {
   "careers_url": "https://www.lupin.com/US/careers/",
   "config": null,
-  "discovered": "2026-12-09T00:59:32+00:00",
+  "discovered": "2026-12-10T05:18:02+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
@@ -434,14 +439,14 @@
    "host": "jobs.sunpharma.com",
    "type": "radancy"
   },
-  "discovered": "2026-12-09T00:58:47+00:00",
+  "discovered": "2026-12-10T05:17:19+00:00",
   "fails": 1,
   "note": "found on https://jobs.sunpharma.com/sunpharma-career/en"
  },
  "144": {
   "careers_url": "https://www.drreddys.com/careers",
   "config": null,
-  "discovered": "2026-12-09T00:59:09+00:00",
+  "discovered": "2026-12-10T05:17:38+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
@@ -487,21 +492,21 @@
  "154": {
   "careers_url": "https://www.fii-usa.com/careers",
   "config": null,
-  "discovered": "2026-12-09T01:01:27+00:00",
+  "discovered": "2026-12-10T05:18:23+00:00",
   "fails": 0,
   "note": "careers page unreachable"
  },
  "156": {
   "careers_url": "https://www.asml.com/en/careers",
   "config": null,
-  "discovered": "2026-12-09T01:05:05+00:00",
+  "discovered": "2026-12-10T05:20:33+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
  "157": {
   "careers_url": "https://www.nxp.com/company/about-nxp/careers:CAREERS",
   "config": null,
-  "discovered": "2026-12-09T01:03:34+00:00",
+  "discovered": "2026-12-10T05:19:38+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
@@ -561,8 +566,8 @@
    "tenant": "jabil",
    "type": "workday"
   },
-  "discovered": "2026-12-06T22:15:09+00:00",
-  "fails": 1,
+  "discovered": "2026-12-10T05:21:22+00:00",
+  "fails": 0,
   "note": "found on https://careers.jabil.com/"
  },
  "164": {
@@ -573,14 +578,14 @@
    "tenant": "flextronics",
    "type": "workday"
   },
-  "discovered": "2026-12-06T22:15:01+00:00",
+  "discovered": "2026-12-10T05:21:53+00:00",
   "fails": 1,
   "note": "workday URL given"
  },
  "165": {
   "careers_url": "https://www.sanmina.com/careers/",
   "config": null,
-  "discovered": "2026-12-09T01:05:48+00:00",
+  "discovered": "2026-12-10T05:21:15+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
@@ -590,14 +595,14 @@
    "host": "careers.celestica.com",
    "type": "successfactors"
   },
-  "discovered": "2026-12-02T02:03:31+00:00",
+  "discovered": "2026-12-10T05:27:05+00:00",
   "fails": 0,
   "note": "found on https://careers.celestica.com/ (browser)"
  },
  "167": {
   "careers_url": "https://www.skyworksinc.com/careers",
   "config": null,
-  "discovered": "2026-12-09T01:05:23+00:00",
+  "discovered": "2026-12-10T05:20:49+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
@@ -636,14 +641,14 @@
  "172": {
   "careers_url": "https://www.sandisk.com/company/careers",
   "config": null,
-  "discovered": "2026-12-09T01:06:23+00:00",
+  "discovered": "2026-12-10T05:22:24+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
  "173": {
   "careers_url": "https://www.bench.com/careers",
   "config": null,
-  "discovered": "2026-12-09T01:07:59+00:00",
+  "discovered": "2026-12-10T05:23:08+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
@@ -666,14 +671,14 @@
    "tenant": "kei",
    "type": "workday"
   },
-  "discovered": "2026-12-09T01:08:56+00:00",
+  "discovered": "2026-12-10T05:23:15+00:00",
   "fails": 0,
   "note": "found on https://www.kimballelectronics.com/career"
  },
  "176": {
   "careers_url": "https://www.fabrinet.com/careers",
   "config": null,
-  "discovered": "2026-12-09T01:08:48+00:00",
+  "discovered": "2026-12-10T05:24:08+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
@@ -685,7 +690,7 @@
    "tenant": "methode",
    "type": "workday"
   },
-  "discovered": "2026-12-07T05:22:05+00:00",
+  "discovered": "2026-12-10T05:24:28+00:00",
   "fails": 0,
   "note": "found on https://www.methode.com/careers/"
  },
@@ -702,7 +707,7 @@
  "179": {
   "careers_url": "https://www.amphenol.com/careers",
   "config": null,
-  "discovered": "2026-12-09T01:08:13+00:00",
+  "discovered": "2026-12-10T05:23:33+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
@@ -725,8 +730,8 @@
    "tenant": "entegris",
    "type": "workday"
   },
-  "discovered": "2026-12-06T22:17:51+00:00",
-  "fails": 1,
+  "discovered": "2026-12-10T05:24:39+00:00",
+  "fails": 0,
   "note": "found on https://entegris.wd1.myworkdayjobs.com/EntegrisCareers"
  },
  "182": {
@@ -761,7 +766,7 @@
    "tenant": "vishay",
    "type": "workday"
   },
-  "discovered": "2026-12-09T01:09:25+00:00",
+  "discovered": "2026-12-10T05:26:44+00:00",
   "fails": 1,
   "note": "found on https://jobs.vishay.com/career-areas/"
  },
@@ -779,7 +784,7 @@
  "188": {
   "careers_url": "https://www.eaton.com/us/en-us/company/careers.html",
   "config": null,
-  "discovered": "2026-12-09T01:09:12+00:00",
+  "discovered": "2026-12-10T05:25:35+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
@@ -797,21 +802,21 @@
  "19": {
   "careers_url": "https://www.polaris.com/en-us/careers/",
   "config": null,
-  "discovered": "2026-12-09T00:26:13+00:00",
+  "discovered": "2026-12-10T04:41:31+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
  "190": {
   "careers_url": "https://www.parker.com/us/en/careers.html",
   "config": null,
-  "discovered": "2026-12-09T01:09:40+00:00",
+  "discovered": "2026-12-10T05:25:49+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
  "192": {
   "careers_url": "https://www.se.com/us/en/about-us/careers/",
   "config": null,
-  "discovered": "2026-12-09T01:10:05+00:00",
+  "discovered": "2026-12-10T05:26:18+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
@@ -845,7 +850,7 @@
    "tenant": "dow",
    "type": "workday"
   },
-  "discovered": "2026-12-07T05:24:07+00:00",
+  "discovered": "2026-12-10T05:28:09+00:00",
   "fails": 0,
   "note": "found on https://corporate.dow.com/en-us/careers/hiring-process.html"
  },
@@ -890,7 +895,7 @@
  "20": {
   "careers_url": "https://careers.harley-davidson.com/",
   "config": null,
-  "discovered": "2026-12-09T00:25:35+00:00",
+  "discovered": "2026-12-10T04:40:55+00:00",
   "fails": 0,
   "note": "careers page unreachable"
  },
@@ -914,7 +919,7 @@
    "tenant": "globalhr",
    "type": "workday"
   },
-  "discovered": "2026-12-07T05:25:18+00:00",
+  "discovered": "2026-12-10T05:28:38+00:00",
   "fails": 0,
   "note": "found on https://careers.rtx.com/global/en"
  },
@@ -966,9 +971,9 @@
  "209": {
   "careers_url": "https://www.textron.com/careers",
   "config": null,
-  "discovered": "2026-12-09T01:16:16+00:00",
+  "discovered": "2026-12-10T05:29:31+00:00",
   "fails": 0,
-  "note": "careers page unreachable"
+  "note": "no supported platform found"
  },
  "21": {
   "careers_url": "https://www.magna.com/careers",
@@ -986,14 +991,14 @@
  "210": {
   "careers_url": "https://www.gd.com/careers",
   "config": null,
-  "discovered": "2026-12-09T01:11:52+00:00",
+  "discovered": "2026-12-10T05:30:08+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
  "211": {
   "careers_url": "https://www.deere.com/en/our-company/careers/",
   "config": null,
-  "discovered": "2026-12-09T01:11:14+00:00",
+  "discovered": "2026-12-10T05:30:28+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
@@ -1010,7 +1015,7 @@
  "213": {
   "careers_url": "https://www.agcocorp.com/careers",
   "config": null,
-  "discovered": "2026-12-09T01:12:07+00:00",
+  "discovered": "2026-12-10T05:30:43+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
@@ -1050,14 +1055,14 @@
  "217": {
   "careers_url": "https://www.hitachi.us/careers",
   "config": null,
-  "discovered": "2026-12-09T01:12:46+00:00",
+  "discovered": "2026-12-10T05:30:52+00:00",
   "fails": 0,
   "note": "careers page unreachable"
  },
  "218": {
   "careers_url": "https://us.mitsubishielectric.com/fa/en/about-us/careers",
   "config": null,
-  "discovered": "2026-12-09T01:14:59+00:00",
+  "discovered": "2026-12-10T05:31:59+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
@@ -1097,7 +1102,7 @@
  "221": {
   "careers_url": "https://careers.carrier.com/",
   "config": null,
-  "discovered": "2026-12-09T01:12:54+00:00",
+  "discovered": "2026-12-10T05:31:01+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
@@ -1109,8 +1114,8 @@
    "tenant": "jci",
    "type": "workday"
   },
-  "discovered": "2026-12-06T22:24:56+00:00",
-  "fails": 1,
+  "discovered": "2026-12-10T05:32:08+00:00",
+  "fails": 0,
   "note": "found on https://jobs.johnsoncontrols.com/"
  },
  "223": {
@@ -1131,8 +1136,8 @@
    "tenant": "flowserve",
    "type": "workday"
   },
-  "discovered": "2026-12-08T04:03:48+00:00",
-  "fails": 1,
+  "discovered": "2026-12-10T05:33:36+00:00",
+  "fails": 0,
   "note": "found on https://careers.flowserve.com/?utm_source=flowserve.com&utm_medium=referral&utm_campaign=careerssite&vs=4263"
  },
  "225": {
@@ -1141,7 +1146,7 @@
    "host": "careersenus-itt-inc.icims.com",
    "type": "icims"
   },
-  "discovered": "2026-12-09T01:13:44+00:00",
+  "discovered": "2026-12-10T05:33:20+00:00",
   "fails": 1,
   "note": "found on https://www.itt.com/people-careers/application-faq (browser)"
  },
@@ -1160,7 +1165,7 @@
  "227": {
   "careers_url": "https://www.dovercorporation.com/careers",
   "config": null,
-  "discovered": "2026-12-09T01:13:52+00:00",
+  "discovered": "2026-12-10T05:33:29+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
@@ -1200,7 +1205,7 @@
  "230": {
   "careers_url": "https://www.stanleyblackanddecker.com/careers",
   "config": null,
-  "discovered": "2026-12-09T01:21:17+00:00",
+  "discovered": "2026-12-10T05:37:53+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
@@ -1210,14 +1215,14 @@
    "host": "careers-snapon.icims.com",
    "type": "icims"
   },
-  "discovered": "2026-12-09T01:16:47+00:00",
+  "discovered": "2026-12-10T05:33:36+00:00",
   "fails": 1,
   "note": "found on https://www.snapon.com/EN/Careers"
  },
  "232": {
   "careers_url": "https://careers.generac.com/en/",
   "config": null,
-  "discovered": "2026-12-09T01:18:00+00:00",
+  "discovered": "2026-12-10T05:34:37+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
@@ -1313,7 +1318,7 @@
    "host": "careers-celanese.icims.com",
    "type": "icims"
   },
-  "discovered": "2026-12-09T01:18:07+00:00",
+  "discovered": "2026-12-10T05:34:44+00:00",
   "fails": 1,
   "note": "found on https://www.celanese.com/careers"
  },
@@ -1352,14 +1357,14 @@
  "245": {
   "careers_url": "https://www.averydennison.com/en/home/careers.html",
   "config": null,
-  "discovered": "2026-12-09T01:18:16+00:00",
+  "discovered": "2026-12-10T05:34:52+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
  "246": {
   "careers_url": "https://www.corning.com/worldwide/en/careers.html",
   "config": null,
-  "discovered": "2026-12-09T01:18:30+00:00",
+  "discovered": "2026-12-10T05:35:06+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
@@ -1376,7 +1381,7 @@
  "248": {
   "careers_url": "https://www.saint-gobain-northamerica.com/careers",
   "config": null,
-  "discovered": "2026-12-09T01:18:45+00:00",
+  "discovered": "2026-12-10T05:35:21+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
@@ -1395,14 +1400,14 @@
  "25": {
   "careers_url": "https://www.borgwarner.com/careers",
   "config": null,
-  "discovered": "2026-12-09T00:29:15+00:00",
+  "discovered": "2026-12-10T04:44:51+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
  "250": {
   "careers_url": "https://www.amcor.com/careers",
   "config": null,
-  "discovered": "2026-12-09T01:19:30+00:00",
+  "discovered": "2026-12-10T05:36:06+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
@@ -1429,21 +1434,21 @@
  "28": {
   "careers_url": "https://www.autoliv.com/careers",
   "config": null,
-  "discovered": "2026-12-09T00:31:16+00:00",
+  "discovered": "2026-12-10T04:45:40+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
  "29": {
   "careers_url": "https://www.densocareers.com/",
   "config": null,
-  "discovered": "2026-12-09T00:30:26+00:00",
+  "discovered": "2026-12-10T04:44:17+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
  "3": {
   "careers_url": "https://lucidmotors.com/careers",
   "config": null,
-  "discovered": "2026-12-09T00:27:42+00:00",
+  "discovered": "2026-12-10T04:43:45+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
@@ -1455,14 +1460,14 @@
    "tenant": "valeo",
    "type": "workday"
   },
-  "discovered": "2026-12-09T00:32:21+00:00",
+  "discovered": "2026-12-10T04:45:48+00:00",
   "fails": 1,
   "note": "found on https://www.valeo.com/en/careers/"
  },
  "31": {
   "careers_url": "https://jobs.continental.com/en/",
   "config": null,
-  "discovered": "2026-12-09T00:32:12+00:00",
+  "discovered": "2026-12-10T04:46:42+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
@@ -1494,7 +1499,7 @@
    "tenant": "adient",
    "type": "workday"
   },
-  "discovered": "2026-12-08T03:24:34+00:00",
+  "discovered": "2026-12-10T04:46:49+00:00",
   "fails": 1,
   "note": "found on https://www.adient.com/careers/"
  },
@@ -1511,28 +1516,28 @@
  "36": {
   "careers_url": "https://www.brose.com/us-en/career/",
   "config": null,
-  "discovered": "2026-12-09T00:33:07+00:00",
+  "discovered": "2026-12-10T04:47:19+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
  "37": {
   "careers_url": "https://www.forvia.com/en/careers",
   "config": null,
-  "discovered": "2026-12-09T00:32:36+00:00",
+  "discovered": "2026-12-10T04:47:03+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
  "38": {
   "careers_url": "https://www.hanonsystems.com/careers",
   "config": null,
-  "discovered": "2026-12-09T00:32:51+00:00",
+  "discovered": "2026-12-10T04:47:35+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
  "39": {
   "careers_url": "https://www.yanfeng.com/en/careers",
   "config": null,
-  "discovered": "2026-12-09T00:33:47+00:00",
+  "discovered": "2026-12-10T04:48:10+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
@@ -1559,49 +1564,49 @@
  "41": {
   "careers_url": "https://www.molex.com/en-us/careers",
   "config": null,
-  "discovered": "2026-12-09T00:55:24+00:00",
+  "discovered": "2026-12-10T05:12:31+00:00",
   "fails": 0,
   "note": "careers page unreachable"
  },
  "42": {
   "careers_url": "https://www.yazaki-na.com/careers",
   "config": null,
-  "discovered": "2026-12-09T00:34:04+00:00",
+  "discovered": "2026-12-10T04:48:26+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
  "43": {
   "careers_url": "https://www.sewsus.com/careers",
   "config": null,
-  "discovered": "2026-12-09T00:34:16+00:00",
+  "discovered": "2026-12-10T04:51:14+00:00",
   "fails": 0,
-  "note": "careers page unreachable"
+  "note": "no supported platform found"
  },
  "44": {
   "careers_url": "https://www.jtekt-na.com/careers",
   "config": null,
-  "discovered": "2026-12-09T00:35:42+00:00",
+  "discovered": "2026-12-10T04:48:43+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
  "45": {
   "careers_url": "https://www.nskamericas.com/en/careers.html",
   "config": null,
-  "discovered": "2026-12-09T00:35:23+00:00",
+  "discovered": "2026-12-10T04:49:58+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
  "46": {
   "careers_url": "https://www.ntnamericas.com/en/careers",
   "config": null,
-  "discovered": "2026-12-09T00:36:32+00:00",
+  "discovered": "2026-12-10T04:51:48+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
  "47": {
   "careers_url": "https://www.schaeffler.us/en/career/",
   "config": null,
-  "discovered": "2026-12-09T00:35:58+00:00",
+  "discovered": "2026-12-10T04:50:14+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
@@ -1618,7 +1623,7 @@
  "5": {
   "careers_url": "https://careers.stellantis.com/",
   "config": null,
-  "discovered": "2026-12-09T00:30:11+00:00",
+  "discovered": "2026-12-10T04:43:00+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
@@ -1652,35 +1657,35 @@
  "53": {
   "careers_url": "https://www.gestamp.com/careers",
   "config": null,
-  "discovered": "2026-12-09T00:36:48+00:00",
+  "discovered": "2026-12-10T04:52:03+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
  "54": {
   "careers_url": "https://www.martinrea.com/careers/",
   "config": null,
-  "discovered": "2026-12-09T00:38:14+00:00",
+  "discovered": "2026-12-10T04:53:06+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
  "55": {
   "careers_url": "https://abctechnologies.com/careers/",
   "config": null,
-  "discovered": "2026-12-09T00:42:38+00:00",
+  "discovered": "2026-12-10T04:57:34+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
  "56": {
   "careers_url": "https://www.flex-n-gate.com/careers",
   "config": null,
-  "discovered": "2026-12-09T00:37:11+00:00",
+  "discovered": "2026-12-10T04:53:28+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
  "57": {
   "careers_url": "https://www.webasto-group.com/en/careers/",
   "config": null,
-  "discovered": "2026-12-09T00:38:47+00:00",
+  "discovered": "2026-12-10T04:53:59+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
@@ -1699,7 +1704,7 @@
  "59": {
   "careers_url": "https://www.visteon.com/careers/",
   "config": null,
-  "discovered": "2026-12-09T00:39:08+00:00",
+  "discovered": "2026-12-10T04:54:19+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
@@ -1718,49 +1723,49 @@
  "60": {
   "careers_url": "https://www.tg-na.com/careers",
   "config": null,
-  "discovered": "2026-12-09T00:38:54+00:00",
+  "discovered": "2026-12-10T04:53:35+00:00",
   "fails": 0,
   "note": "careers page unreachable"
  },
  "61": {
   "careers_url": "https://www.nhkusa.com/careers",
   "config": null,
-  "discovered": "2026-12-09T00:45:20+00:00",
+  "discovered": "2026-12-10T05:00:07+00:00",
   "fails": 0,
   "note": "careers page unreachable"
  },
  "62": {
   "careers_url": "https://www.kautex.com/en/careers",
   "config": null,
-  "discovered": "2026-12-09T00:39:50+00:00",
+  "discovered": "2026-12-10T04:55:45+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
  "63": {
   "careers_url": "https://www.iacgroup.com/careers",
   "config": null,
-  "discovered": "2026-12-09T00:40:34+00:00",
+  "discovered": "2026-12-10T04:55:02+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
  "64": {
   "careers_url": "https://www.cooperstandard.com/careers/",
   "config": null,
-  "discovered": "2026-12-09T00:40:13+00:00",
+  "discovered": "2026-12-10T04:54:42+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
  "65": {
   "careers_url": "https://www.tifluidsystems.com/careers",
   "config": null,
-  "discovered": "2026-12-09T00:41:31+00:00",
+  "discovered": "2026-12-10T04:56:29+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
  "66": {
   "careers_url": "https://www.motherson.com/careers",
   "config": null,
-  "discovered": "2026-12-09T00:40:56+00:00",
+  "discovered": "2026-12-10T04:56:07+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
@@ -1780,14 +1785,14 @@
    "host": "careers-pistongroup.icims.com",
    "type": "icims"
   },
-  "discovered": "2026-12-09T00:41:04+00:00",
+  "discovered": "2026-12-10T04:56:15+00:00",
   "fails": 1,
   "note": "found on https://www.pistonautomotive.com/careers/"
  },
  "69": {
   "careers_url": "https://www.shiloh.com/careers",
   "config": null,
-  "discovered": "2026-12-09T00:43:13+00:00",
+  "discovered": "2026-12-10T04:58:07+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
@@ -1810,7 +1815,7 @@
    "tenant": "bdx",
    "type": "workday"
   },
-  "discovered": "2026-12-09T00:44:16+00:00",
+  "discovered": "2026-12-10T05:00:38+00:00",
   "fails": 1,
   "note": "found on https://jobs.bd.com/en"
  },
@@ -1843,7 +1848,7 @@
    "tenant": "illumina",
    "type": "workday"
   },
-  "discovered": "2026-12-07T04:58:09+00:00",
+  "discovered": "2026-12-10T05:00:42+00:00",
   "fails": 0,
   "note": "found on https://www.illumina.com/company/careers.html"
  },
@@ -1855,7 +1860,7 @@
    "tenant": "stryker",
    "type": "workday"
   },
-  "discovered": "2026-12-09T00:44:23+00:00",
+  "discovered": "2026-12-10T05:01:59+00:00",
   "fails": 1,
   "note": "found on https://careers.stryker.com/"
  },
@@ -1867,8 +1872,8 @@
    "tenant": "abbott",
    "type": "workday"
   },
-  "discovered": "2026-12-08T03:39:49+00:00",
-  "fails": 1,
+  "discovered": "2026-12-10T05:00:56+00:00",
+  "fails": 0,
   "note": "found on https://www.jobs.abbott/us/en"
  },
  "78": {
@@ -1884,7 +1889,7 @@
  "8": {
   "careers_url": "https://www.nissanusa.com/about/careers.html",
   "config": null,
-  "discovered": "2026-12-09T00:25:29+00:00",
+  "discovered": "2026-12-10T04:40:48+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
@@ -1907,7 +1912,7 @@
    "tenant": "jj",
    "type": "workday"
   },
-  "discovered": "2026-12-09T00:45:50+00:00",
+  "discovered": "2026-12-10T05:05:26+00:00",
   "fails": 0,
   "note": "found on https://www.careers.jnj.com/en/"
  },
@@ -1942,7 +1947,7 @@
    "tenant": "resmed",
    "type": "workday"
   },
-  "discovered": "2026-12-09T00:50:30+00:00",
+  "discovered": "2026-12-10T05:06:44+00:00",
   "fails": 1,
   "note": "found on https://careers.resmed.com/"
  },
@@ -1954,7 +1959,7 @@
    "tenant": "insulet",
    "type": "workday"
   },
-  "discovered": "2026-12-07T05:00:46+00:00",
+  "discovered": "2026-12-10T05:06:55+00:00",
   "fails": 0,
   "note": "found on https://www.insulet.com/working-at-insulet/students-and-early-careers"
  },
@@ -1972,14 +1977,14 @@
  "88": {
   "careers_url": "https://careers.hologic.com/",
   "config": null,
-  "discovered": "2026-12-09T00:50:23+00:00",
+  "discovered": "2026-12-10T05:06:37+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
  "89": {
   "careers_url": "https://jobs.aligntech.com/",
   "config": null,
-  "discovered": "2026-12-09T00:52:11+00:00",
+  "discovered": "2026-12-10T05:08:32+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
@@ -2040,14 +2045,14 @@
  "95": {
   "careers_url": "https://www.masimo.com/company/careers/",
   "config": null,
-  "discovered": "2026-12-09T00:51:14+00:00",
+  "discovered": "2026-12-10T05:07:37+00:00",
   "fails": 0,
   "note": "no supported platform found"
  },
  "96": {
   "careers_url": "https://careers.integer.net/",
   "config": null,
-  "discovered": "2026-12-09T00:51:20+00:00",
+  "discovered": "2026-12-10T05:07:43+00:00",
   "fails": 0,
   "note": "careers page unreachable"
  },
@@ -2081,7 +2086,7 @@
    "tenant": "haemonetics",
    "type": "workday"
   },
-  "discovered": "2026-12-09T00:52:27+00:00",
+  "discovered": "2026-12-10T05:09:06+00:00",
   "fails": 0,
   "note": "found on https://www.haemonetics.com/careers"
  }
