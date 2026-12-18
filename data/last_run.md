@@ -1,49 +1,43 @@
-## Job tracker run 2026-12-17T18:38:44+00:00
+## Job tracker run 2026-12-18T02:43:27+00:00
 
-Companies OK: **114** · failed: **136** · new roles: **43**
+Companies OK: **97** · failed: **153** · new roles: **37**
 
 | Company | Role | Location | Family |
 |---|---|---|---|
-| Collins Aerospace | [Manufacturing Engineer II](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CA-GOLETA-H01--6380-Hollister-Ave--BLDG-H01/Manufacturing-Engineer-II_01893631-1) | US-CA-GOLETA-H01 ~ 6380 Hollister Ave ~ BLDG H01 | Manufacturing Engineer |
-| Collins Aerospace | [Manufacturing Engineer I](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CA-GOLETA-B03--75-Coromar-Dr--BLDG-B03/Manufacturing-Engineer-I_01895443) | US-CA-GOLETA-B03 ~ 75 Coromar Dr ~ BLDG B03 | Manufacturing Engineer |
-| Lockheed Martin | [Manufacturing Engineer Asc - Early Career](https://lockheedmartin.eightfold.ai/careers/job/996477012658) | Chelmsford, MA | Manufacturing Engineer |
-| Lockheed Martin | [Manufacturing Engineer - E2](https://lockheedmartin.eightfold.ai/careers/job/996478375669) | Orlando, FL | Manufacturing Engineer |
-| Philips North America | [Advanced Manufacturing Engineer - Medical Device NPI (Bedford, MA)](https://www.careers.philips.com/na/en/job/591191) | Bedford, Massachusetts, United States, Massachusetts, United | Manufacturing Engineer |
-| RTX | [Manufacturing Engineer II](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CA-GOLETA-H01--6380-Hollister-Ave--BLDG-H01/Manufacturing-Engineer-II_01893631-1) | US-CA-GOLETA-H01 ~ 6380 Hollister Ave ~ BLDG H01 | Manufacturing Engineer |
-| RTX | [Manufacturing Engineer I](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CA-GOLETA-B03--75-Coromar-Dr--BLDG-B03/Manufacturing-Engineer-I_01895443) | US-CA-GOLETA-B03 ~ 75 Coromar Dr ~ BLDG B03 | Manufacturing Engineer |
-| Cummins | [Manufacturing Process Team Leader - 2nd Shift](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2443584) | Morristown, TN, United States | Process Engineer |
-| Cummins | [Manufacturing Process Team Lead - 3rd Shift](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444062) | Morristown, TN, United States | Process Engineer |
-| Cummins | [Manufacturing Process Team Leader - 1st Shift](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444060) | Morristown, TN, United States | Process Engineer |
-| Cummins | [Manufacturing Process Team Leader - 2nd Shift](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444061) | Morristown, TN, United States | Process Engineer |
-| L3Harris Technologies | [Sr. Specialist, Quality Process Engineer- Chemical Processing](https://careers.l3harris.com/en/job/canoga-park/sr-specialist-quality-process-engineer-chemical-processing/4832/104723937808) | Canoga Park, CA | Process Engineer |
-| RTX | [Senior Systems Process Engineer](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-NM-WHITE-SANDS-LC38--Bldg-23626-LC-38-Nike-Ave--BLDG-LC38-External-Site/Senior-Systems-Process-Engineer_01894341) | US-NM-WHITE SANDS-LC38 ~ Bldg. 23626, LC-38 Nike Ave ~ BLDG  | Process Engineer |
-| Samsung Austin Semiconductor | [Photo Process Engineer](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/1530-FM-973-Taylor-TX-USA/Photo-Process-Engineer_R121705) | 1530 FM 973 Taylor, TX, USA | Process Engineer |
-| Samsung Austin Semiconductor | [Metrology Process Engineer](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/12100-Samsung-Blvd-Austin-TX-USA/Metrology-Process-Engineer_R123048) | 12100 Samsung Blvd, Austin, TX, USA | Process Engineer |
-| Texas Instruments | [CMP/Wet/YE Execution Process Engineer (SM1)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020903) | Sherman, TX, United States | Process Engineer |
-| Valeo | [Injection Process Engineer VIE](https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Hamilton-OH/Injection-Process-Engineer-VIE_REQ2026084522) | Hamilton, OH | Process Engineer |
-| Vishay Intertechnology | [Process Engineer – Automation & Manufacturing Processes](https://vishay.wd3.myworkdayjobs.com/VishayCareers/job/Selb-DE/Process-Engineer---Automation---Manufacturing-Processes_JR-22101-1) | Selb, DE | Process Engineer |
-| Vishay Intertechnology | [Engineer Process Engineering](https://vishay.wd3.myworkdayjobs.com/VishayCareers/job/Migdal-Haemek-IL/Engineer-Process-Engineering_JR-22233) | Migdal Haemek, IL | Process Engineer |
-| Vishay Intertechnology | [Sr.Officer-Process Engineering](https://vishay.wd3.myworkdayjobs.com/VishayCareers/job/Loni-IN/SrOfficer-Process-Engineering_JR-20266-1) | Loni, IN | Process Engineer |
-| Vishay Intertechnology | [Production Engineer (m/w/d)](https://vishay.wd3.myworkdayjobs.com/VishayCareers/job/Itzehoe-DE/Production-Engineer--m-w-d-_JR-22207) | Itzehoe, DE | Production Engineer |
-| Collins Aerospace | [Sr. Operations Quality Engineer](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-AZ-TUCSON-851--1151-E-Hermans-Rd--BLDG-851-External-Site/Sr-Operations-Quality-Engineer_01895396) | US-AZ-TUCSON-851 ~ 1151 E Hermans Rd ~ BLDG 851 (External Si | Quality Engineer |
-| Collins Aerospace | [Sr. Quality Engineer - Space Systems (Onsite)](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CT-WINDSOR-LOCKS-B1A--1-Hamilton-Rd--BLDG-1A/Sr-Quality-Engineer---Space-Systems--Onsite-_01894593) | US-CT-WINDSOR LOCKS-B1A ~ 1 Hamilton Rd ~ BLDG 1A | Quality Engineer |
-| Intel | [Substrate Packaging Technology Development Quality Engineer](https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Substrate-Packaging-Technology-Development-Quality-Engineer_JR0290059) | US, Arizona, Phoenix | Quality Engineer |
-| L3Harris Technologies | [Associate, Quality Engineer](https://careers.l3harris.com/en/job/john-c-stennis-space-center/associate-quality-engineer/4832/104711415456) | John C Stennis Space Center, MS | Quality Engineer |
-| L3Harris Technologies | [Specialist, Quality Engineer](https://careers.l3harris.com/en/job/john-c-stennis-space-center/specialist-quality-engineer/4832/104711415424) | John C Stennis Space Center, MS | Quality Engineer |
-| L3Harris Technologies | [Rocket Motor Quality Engineer](https://careers.l3harris.com/en/job/orange/rocket-motor-quality-engineer/4832/104723937824) | Orange, VA | Quality Engineer |
-| L3Harris Technologies | [Specialist, Quality Engineering](https://careers.l3harris.com/en/job/north-amityville/specialist-quality-engineering/4832/104728324192) | North Amityville, NY | Quality Engineer |
-| Lear Corporation | [Advanced Quality Engineer](https://jobs.lear.com/job/Advanced-Quality-Engineer/1463987633/) | HN | Quality Engineer |
-| Lockheed Martin | [Program Quality Engineering Mgr - L5](https://lockheedmartin.eightfold.ai/careers/job/996478570048) | Fort Wayne, IN | Quality Engineer |
-| Lockheed Martin | [Quality Engineer Stf - E4](https://lockheedmartin.eightfold.ai/careers/job/996478568804) | Orlando, FL | Quality Engineer |
-| RTX | [Sr. Operations Quality Engineer](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-AZ-TUCSON-851--1151-E-Hermans-Rd--BLDG-851-External-Site/Sr-Operations-Quality-Engineer_01895396) | US-AZ-TUCSON-851 ~ 1151 E Hermans Rd ~ BLDG 851 (External Si | Quality Engineer |
-| RTX | [Sr. Quality Engineer - Space Systems (Onsite)](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CT-WINDSOR-LOCKS-B1A--1-Hamilton-Rd--BLDG-1A/Sr-Quality-Engineer---Space-Systems--Onsite-_01894593) | US-CT-WINDSOR LOCKS-B1A ~ 1 Hamilton Rd ~ BLDG 1A | Quality Engineer |
-| Texas Instruments | [Customer Quality Engineer - Linear Power](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020918) | Dallas, TX, United States | Quality Engineer |
-| 3M | [Capital Project Engineer*](https://3m.wd1.myworkdayjobs.com/Search/job/US-Missouri-Nevada/Capital-Project-Engineer-_R01175330-1) | US, Missouri, Nevada | Manufacturing Project Engineer |
-| Collins Aerospace | [Business Systems Project Engineer](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-TX-MCKINNEY-513WD--2501-W-University-Dr--WING-D-BLDG/Business-Systems-Project-Engineer_01895058) | US-TX-MCKINNEY-513WD ~ 2501 W University Dr ~ WING D BLDG | Manufacturing Project Engineer |
-| Collins Aerospace | [Sr Prin Eng, Project Engineer](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-IN-FT-WAYNE-150A--1010-Production-Rd--BLDG-150A/Sr-Prin-Eng--Project-Engineer_01895315) | US-IN-FT WAYNE-150A ~ 1010 Production Rd ~ BLDG 150A | Manufacturing Project Engineer |
-| Emerson | [Manufacturing Project Engineer](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015467) | Chanhassen, MN, United States | Manufacturing Project Engineer |
-| GE Vernova | [Lead Project Engineer - Grid Integration](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Greenville/Lead-Project-Engineer---Grid-Integration_R5062250) | Greenville; Atlanta; Houston; Schenectady, United States of  | Manufacturing Project Engineer |
-| L3Harris Technologies | [Sr. Associate, Project Engineering](https://careers.l3harris.com/en/job/canoga-park/sr-associate-project-engineering/4832/104728324128) | Canoga Park, CA | Manufacturing Project Engineer |
-| Lockheed Martin | [Project Engineer - E2](https://lockheedmartin.eightfold.ai/careers/job/996478357746) | Littleton, CO | Manufacturing Project Engineer |
-| RTX | [Business Systems Project Engineer](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-TX-MCKINNEY-513WD--2501-W-University-Dr--WING-D-BLDG/Business-Systems-Project-Engineer_01895058) | US-TX-MCKINNEY-513WD ~ 2501 W University Dr ~ WING D BLDG | Manufacturing Project Engineer |
-| RTX | [Sr Prin Eng, Project Engineer](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-IN-FT-WAYNE-150A--1010-Production-Rd--BLDG-150A/Sr-Prin-Eng--Project-Engineer_01895315) | US-IN-FT WAYNE-150A ~ 1010 Production Rd ~ BLDG 150A | Manufacturing Project Engineer |
+| Lockheed Martin | [Industrial Engineer - Early Career](https://lockheedmartin.eightfold.ai/careers/job/996476762429) | Troy, AL | Industrial Engineer |
+| American Axle & Manufacturing | [Coordinator Manufacturing Engineer](https://careers.dauch.com/en/job/three-rivers/coordinator-manufacturing-engineer/44944/104736851040) | Three Rivers, MI | Manufacturing Engineer |
+| Edwards Lifesciences | [Senior Manufacturing Engineer, Metals Processing](https://edwards.wd5.myworkdayjobs.com/EdwardsCareers/job/USA---Utah--Salt-Lake-City/Senior-Manufacturing-Engineer--Metals-Processing_Req-52717) | USA - Utah – Salt Lake City | Manufacturing Engineer |
+| Ford Motor Company | [Manufacturing Engineer- Virtual Electrical Manufacturing](https://www.careers.ford.com/en/job/dearborn/manufacturing-engineer-virtual-electrical-manufacturing/48560/104730347952) | Dearborn, MI | Manufacturing Engineer |
+| GE Aerospace | [Design and Planning Engineer - Manufacturing Engineering](https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Gloucester/Design-and-Planning-Engineer---Manufacturing-Engineering_R5043854-1) | Gloucester | Manufacturing Engineer |
+| GKN Automotive | [Coordinator Manufacturing Engineer](https://careers.dauch.com/en/job/three-rivers/coordinator-manufacturing-engineer/44944/104736851040) | Three Rivers, MI | Manufacturing Engineer |
+| Intuitive Surgical | [Manufacturing Engineer](https://jobs.smartrecruiters.com/Intuitive/744000167767419) | Blacksburg, VA, US | Manufacturing Engineer |
+| L3Harris Technologies | [Ceramics Manufacturing Engineer](https://careers.l3harris.com/en/job/salt-lake-city/ceramics-manufacturing-engineer/4832/104744691360) | Salt Lake City, UT | Manufacturing Engineer |
+| Lockheed Martin | [Manufacturing Engineer Sr - E3](https://lockheedmartin.eightfold.ai/careers/job/996478567500) | Lufkin, TX | Manufacturing Engineer |
+| Lockheed Martin | [Manufacturing Engineering Supervisor](https://lockheedmartin.eightfold.ai/careers/job/996478461920) | Archbald, PA | Manufacturing Engineer |
+| Lockheed Martin | [Manufacturing Engineering Asc Mgr - Level 4](https://lockheedmartin.eightfold.ai/careers/job/996478385947) | Littleton, CO | Manufacturing Engineer |
+| Medtronic | [Principal Manufacturing Engineer - Injection Molding](https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Brooklyn-Center-Minnesota-United-States-of-America/Principal-Manufacturing-Engineer---Injection-Molding_R83838-1) | Brooklyn Center, Minnesota, United States of America | Manufacturing Engineer |
+| Northrop Grumman | [Sr Principal Manufacturing Engineer](https://ngc.eightfold.ai/careers/job/1340075990287) | United States-California-El Segundo | Manufacturing Engineer |
+| Wabtec | [Manufacturing Engineer](https://jobs.smartrecruiters.com/Wabtec/3743990017522826) | Erie, PA, US | Manufacturing Engineer |
+| Applied Materials | [Process Engineer IV](https://careers.appliedmaterials.com/careers/job/790320143730) | Santa Clara,CA | Process Engineer |
+| Applied Materials | [New College Grad - Process Engineer - MS/PhD (Spring 2027)](https://careers.appliedmaterials.com/careers/job/790320176802) | Santa Clara,CA | Process Engineer |
+| Applied Materials | [Process Engineer](https://careers.appliedmaterials.com/careers/job/790320175793) | Santa Clara,CA | Process Engineer |
+| Dexcom | [Process Development Engineer 1](https://careers.dexcom.com/careers/job/46047639) | San Diego, California | Process Engineer |
+| L3Harris Technologies | [Specialist, Materials Process Engineer](https://careers.l3harris.com/en/job/canoga-park/specialist-materials-process-engineer/4832/104731938400) | Canoga Park, CA | Process Engineer |
+| L3Harris Technologies | [Lead,  Material Process Engineer](https://careers.l3harris.com/en/job/huntsville/lead-material-process-engineer/4832/104731938640) | Huntsville, AL | Process Engineer |
+| Plexus | [Process Engineer Senior](https://plexus.eightfold.ai/careers/job/1099557712862) | Buffalo Grove, IL | Process Engineer |
+| Philips North America | [Continuous Improvement Specialist](https://www.careers.philips.com/na/en/job/592387) | Plymouth, Minnesota, United States, Minnesota, United States | Continuous Improvement Engineer |
+| Terex | [Continuous Improvement Engineer, Marathon Equipment](https://terex.wd1.myworkdayjobs.com/terexcareers/job/US-AL-Vernon/Continuous-Improvement-Engineer--Marathon-Equipment_REQ-15726) | US-AL Vernon | Continuous Improvement Engineer |
+| American Axle & Manufacturing | [Quality Engineer](https://careers.dauch.com/en/job/mebane/quality-engineer/44944/104736856272) | Mebane, NC | Quality Engineer |
+| GKN Automotive | [Quality Engineer](https://careers.dauch.com/en/job/mebane/quality-engineer/44944/104736856272) | Mebane, NC | Quality Engineer |
+| Lockheed Martin | [Quality Engineer](https://lockheedmartin.eightfold.ai/careers/job/996478501044) | Moorestown, NJ | Quality Engineer |
+| Plexus | [Quality Engineer](https://plexus.eightfold.ai/careers/job/1099557787593) | Neenah, WI | Quality Engineer |
+| Plexus | [Quality Engineer](https://plexus.eightfold.ai/careers/job/1099557811202) | Neenah, WI | Quality Engineer |
+| L3Harris Technologies | [Lead,  Project Engineer (Supplier Development Engineer)](https://careers.l3harris.com/en/job/huntsville/lead-project-engineer-supplier-development-engineer/4832/104744691456) | Multiple Locations | Supplier Quality Engineer |
+| Siemens USA | [Supplier Quality Management – Team Lead](https://jobs.siemens.com/en_US/externaljobs/JobDetail/533431) | Raleigh , North Carolina , United States of America | Supplier Quality Engineer |
+| Ford Motor Company | [Senior Audio Validation Engineer](https://www.careers.ford.com/en/job/palo-alto/senior-audio-validation-engineer/48560/104730349168) | Palo Alto, CA | Validation Engineer |
+| Honda | [New Model Principal Project Engineer](https://careers.honda.com/us/en/job/13740) | 19900 State Route 739, Marysville, Ohio, United States | Manufacturing Project Engineer |
+| Texas Instruments | [Technology Transfer Project Engineer (R&D)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020671) | Dallas, TX, United States | Manufacturing Project Engineer |
+| Applied Materials | [ALD NPI Materials Program Manager - (B4)](https://careers.appliedmaterials.com/careers/job/790320171838) | Santa Clara,CA | Advanced Manufacturing / NPI Engineer |
+| GlobalFoundries | [Advanced Manufacturing Equipment Engineer (2027 New College Graduate)](https://careers.gf.com/careers/job/563980770506440) | Malta, New York, United States of America | Advanced Manufacturing / NPI Engineer |
+| Medtronic | [Senior Packaging Engineer](https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Santa-Ana-California-United-States-of-America/Senior-Packaging-Engineer_R82747-1) | Santa Ana, California, United States of America | Packaging Engineer |
+| Emerson | [DeltaV PLC and Controller Product Engineer](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014918) | Austin, TX, United States | Product / DFM Engineer |
