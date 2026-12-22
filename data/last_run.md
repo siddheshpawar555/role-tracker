@@ -1,29 +1,36 @@
-## Job tracker run 2026-12-22T04:11:30+00:00
+## Job tracker run 2026-12-22T20:01:40+00:00
 
-Companies OK: **131** · failed: **119** · new roles: **23**
+Companies OK: **110** · failed: **140** · new roles: **30**
 
 | Company | Role | Location | Family |
 |---|---|---|---|
-| L3Harris Technologies | [Senior Manager, Manufacturing Engineering](https://careers.l3harris.com/en/job/rochester/senior-manager-manufacturing-engineering/4832/104907968528) | Rochester, NY | Manufacturing Engineer |
-| Stryker | [Manufacturing Engineer, Product Transfer (Hybrid)](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Arroyo-Puerto-Rico/Manufacturing-Engineer--Product-Transfer--Hybrid-_R579303) | Arroyo, Puerto Rico | Manufacturing Engineer |
-| Zimmer Biomet | [Manufacturing Engineer I](https://careers.zimmerbiomet.com/us/en/job/13693) | Warsaw, Indiana, United States | Manufacturing Engineer |
-| Zimmer Biomet | [Manufacturing Engineer I](https://careers.zimmerbiomet.com/us/en/job/13692) | Warsaw, Indiana, United States | Manufacturing Engineer |
-| Applied Materials | [Process Engineer III Senior - (E3)](https://careers.appliedmaterials.com/careers/job/790320071878) | Albany,NY | Process Engineer |
-| Corning Incorporated | [Lead Injection Molding Process Engineer](https://careers.corning.com/us/en/job/77945) | Corning, New York, United States, 14831 | Process Engineer |
-| Corning Incorporated | [Senior Injection Molding Process Engineer](https://careers.corning.com/us/en/job/77193) | Corning, New York, United States, 14831 | Process Engineer |
-| Corning Incorporated | [Senior Process Engineer - Melting / Forming](https://careers.corning.com/us/en/job/80907) | Corning, New York, United States, 14831 | Process Engineer |
-| Corning Incorporated | [Project Manager - Manufacturing Process Equipment and Automation](https://careers.corning.com/us/en/job/78701) | Corning, New York, United States, 14831 | Process Engineer |
-| Lam Research | [Field Process Engineer 2](https://careers.lamresearch.com/careers/job/1099557778426) | US-NY-Malta (1035) | Process Engineer |
-| Micron Technology | [PCVD Shift Process Engineer ID1](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/PCVD-Shift-Process-Engineer-ID1_JR119455) | Boise, ID - ID1 | Process Engineer |
-| Northrop Grumman | [Ceramics Matrix Composite Materials & Process Engineer Level 2 or Level 3](https://ngc.eightfold.ai/careers/job/1340076084755) | United States-California-San Diego | Process Engineer |
-| Corning Incorporated | [Continuous Improvement Manager](https://careers.corning.com/us/en/job/79833) | Vineland, New Jersey, United States, 08360 | Continuous Improvement Engineer |
-| Northrop Grumman | [Mechanical Production Engineer Level 2 / 3](https://ngc.eightfold.ai/careers/job/1340076085535) | United States-California-Sunnyvale | Production Engineer |
-| Corning Incorporated | [Customer Quality Engineer](https://careers.corning.com/us/en/job/79581) | Corning, New York, United States, 14831 | Quality Engineer |
-| Corning Incorporated | [Sterilization Assurance Quality Engineer](https://careers.corning.com/us/en/job/80628) | Corning, New York, United States, 14831; Tewksbury, Massachu | Quality Engineer |
-| L3Harris Technologies | [Sr. Associate, Quality Engineer](https://careers.l3harris.com/en/job/canoga-park/sr-associate-quality-engineer/4832/104907968640) | Canoga Park, CA | Quality Engineer |
-| Stryker | [Staff Supplier Quality Engineer](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Michigan-Virtual-Address/Staff-Supplier-Quality-Engineer_R577878) | Michigan, Virtual Address; Pennsylvania, Virtual Address; In | Supplier Quality Engineer |
-| Broadcom | [PCIe Validation Engineer](https://broadcom.wd1.myworkdayjobs.com/External_Career/job/USA-CA-San-Jose-Innovation-Drive/PCIe-Validation-Engineer_R028350) | USA-CA San Jose Innovation Drive; USA-Colorado-Fort Collins- | Validation Engineer |
-| Corning Incorporated | [Quality Systems Engineer, EIG](https://careers.corning.com/us/en/job/78016) | Corning, New York, United States, 14831 | Quality Systems / CAPA Engineer |
-| Toyota Motor North America | [Service Parts Logistics Operations Analyst](https://careers.toyota.com/us/en/job/10342527) | Plano, Texas, 75024 | Manufacturing Data / Operations Analyst |
-| Johnson Controls | [Senior Mechanical Product Engineer (Air Cooled Screw Chillers)](https://jci.wd5.myworkdayjobs.com/JCI/job/New-Freedom-Pennsylvania-United-States-of-America/Senior-Mechanical-Product-Engineer--Air-Cooled-Screw-Chillers-_WD30288230) | New Freedom-Pennsylvania-United States of America | Product / DFM Engineer |
-| Johnson Controls | [Product Engineer (Water Cooled Chiller)](https://jci.wd5.myworkdayjobs.com/JCI/job/San-Antonio-Texas-United-States-of-America/Product-Engineer--Water-Cooled-Chiller-_WD30286711) | San Antonio-Texas-United States of America | Product / DFM Engineer |
+| Northrop Grumman | [Industrial Engineer 2/3](https://ngc.eightfold.ai/careers/job/1340076118073) | United States-West Virginia-Rocket Center | Industrial Engineer |
+| Northrop Grumman | [Sentinel Principal / Sr. Principal Industrial Engineer - 20845](https://ngc.eightfold.ai/careers/job/1340075989038) | United States-Alabama-Madison | Industrial Engineer |
+| Boston Scientific | [Manufacturing Engineer II](https://jobs.bostonscientific.com/job/Arden-Hills-Manufacturing-Engineer-II-MN-55112/1460705900/) | Arden Hills, MN, US, 55112 | Manufacturing Engineer |
+| L3Harris Technologies | [Senior Specialist, Manufacturing Engineer (Welding/Fabrication)](https://careers.l3harris.com/en/job/canoga-park/senior-specialist-manufacturing-engineer-welding-fabrication/4832/104933090064) | Canoga Park, CA | Manufacturing Engineer |
+| L3Harris Technologies | [Senior Specialist, Manufacturing Engineer (Assembly/Welding/Machining) 1](https://careers.l3harris.com/en/job/canoga-park/senior-specialist-manufacturing-engineer-assembly-welding-machining-1/4832/104928497392) | Canoga Park, CA | Manufacturing Engineer |
+| Lockheed Martin | [Manufacturing Engineer Asc - E1](https://lockheedmartin.eightfold.ai/careers/job/996478730541) | Stratford, CT | Manufacturing Engineer |
+| Lockheed Martin | [Manufacturing Engineer - E2](https://lockheedmartin.eightfold.ai/careers/job/996478497128) | Grand Prairie, TX | Manufacturing Engineer |
+| Northrop Grumman | [Manufacturing Engineer 3/4](https://ngc.eightfold.ai/careers/job/1340076115601) | United States-West Virginia-Rocket Center | Manufacturing Engineer |
+| Wabtec | [Manufacturing Engineer - Tooling Supervisor](https://jobs.smartrecruiters.com/Wabtec/3743990017583416) | Plattsburgh, NY, US | Manufacturing Engineer |
+| Abbott | [Manufacturing Process Engineer](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Maine---Scarborough/Manufacturing-Process-Engineer_31170456-1) | United States - Maine - Scarborough | Process Engineer |
+| Abbott | [Sr. Process Engineer](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States--Madison--1-Exact-Lane/Sr-Process-Engineer_31170225-1) | United States > Madison : 1 Exact Lane | Process Engineer |
+| Celestica | [08 - Lead Engineer, Manufacturing Process](https://careers.celestica.com/job/Richardson-08-Lead-Engineer%2C-Manufacturing-Process-TX-75080/1433089433/) | Richardson, TX, US | Process Engineer |
+| Continental | [Manufacturing Process Engineer - Mechanical Engineer Extrusion Area - on site Job ID: REF100604X](https://jobs.continental.com/en/detail-page/job-detail/REF100604X-p-c814ec6d679fc257acb69ae874777ab2/manufacturing-process-engineer-mechanical-engineer-extrusion-area-on-site/) |  | Process Engineer |
+| Northrop Grumman | [Sentinel-Principal Material Process Engineer  18002](https://ngc.eightfold.ai/careers/job/1340076107871) | United States-Utah-Roy; United States-California-Manhattan B | Process Engineer |
+| Northrop Grumman | [Sentinel - Staff Material Process Engineer - 17372](https://ngc.eightfold.ai/careers/job/1340076108572) | United States-Utah-Roy | Process Engineer |
+| Owens Corning | [Continuous Improvement Specialist (Manufacturing)](https://careers.owenscorning.com/job/Tallmadge-Continuous-Improvement-Specialist-%28Manufacturing%29-OH-44278/1420174500/) | Tallmadge, OH, US, 44278 | Continuous Improvement Engineer |
+| L3Harris Technologies | [Associate Manager, Quality Engineering - QA Chief](https://careers.l3harris.com/en/job/cannon-air-force-base/associate-manager-quality-engineering-qa-chief/4832/104933090128) | Cannon Air Force Base, Curry, NM | Quality Engineer |
+| L3Harris Technologies | [Specialist, Quality Engineering - Aircraft Quality Inspector](https://careers.l3harris.com/en/job/cannon-air-force-base/specialist-quality-engineering-aircraft-quality-inspector/4832/104933090176) | Cannon Air Force Base, Curry, NM | Quality Engineer |
+| Lockheed Martin | [Quality Engineer Sr - E3](https://lockheedmartin.eightfold.ai/careers/job/996478601524) | Arlington, TX | Quality Engineer |
+| Lockheed Martin | [Quality Engineer Asc - E1](https://lockheedmartin.eightfold.ai/careers/job/996478698454) | Fort Worth, TX | Quality Engineer |
+| L3Harris Technologies | [Sr. Specialist, Supplier Quality Engineer](https://careers.l3harris.com/en/job/clifton/sr-specialist-supplier-quality-engineer/4832/104936757840) | Clifton, NJ | Supplier Quality Engineer |
+| Beckman Coulter | [Project Engineer](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Pensacola-Florida-United-States/Project-Engineer_R1323558) | Pensacola, Florida, United States | Manufacturing Project Engineer |
+| L3Harris Technologies | [Lead, Project Engineer](https://careers.l3harris.com/en/job/salt-lake-city/lead-project-engineer/4832/104936757664) | Salt Lake City, UT | Manufacturing Project Engineer |
+| L3Harris Technologies | [Lead Project Engineer, Tactical Data Links](https://careers.l3harris.com/en/job/carlsbad/lead-project-engineer-tactical-data-links/4832/104936757792) | Carlsbad, CA | Manufacturing Project Engineer |
+| Northrop Grumman | [Project Engineer 3 / 4](https://ngc.eightfold.ai/careers/job/1340076114287) | United States-Utah-Corinne; United States-Utah-Hill AFB | Manufacturing Project Engineer |
+| Siemens USA | [Business Operations Analyst (m/f/d)](https://jobs.siemens.com/en_US/externaljobs/JobDetail/532648) | Multiple Locations | Manufacturing Data / Operations Analyst |
+| CooperSurgical | [Packaging Engineer 12-Month Contract](https://hcjy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13561) | Victor, NY, United States | Packaging Engineer |
+| Volvo Group North America | [Logistics Packaging Engineer Senior](https://jobs.volvogroup.com/job/Hosakote-Logistics-Packaging-Engineer-Senior-562122/1382013555/) | Hosakote, IN, 562122 | Packaging Engineer |
+| Volvo Group North America | [Logistics Packaging Engineer Professional](https://jobs.volvogroup.com/job/Hosakote-Logistics-Packaging-Engineer-Professional-562122/1382006955/) | Hosakote, IN, 562122 | Packaging Engineer |
+| Hubbell | [Senior Product Engineer](https://careers.hubbell.com/job/Largo-Senior-Product-Engineer-FL-33773-3724/1460733500/) | Largo, FL, US, 33773-3724 | Product / DFM Engineer |
