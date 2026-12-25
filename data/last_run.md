@@ -1,11 +1,14 @@
-## Job tracker run 2026-12-25T03:22:22+00:00
+## Job tracker run 2026-12-25T19:27:37+00:00
 
-Companies OK: **134** · failed: **116** · new roles: **5**
+Companies OK: **152** · failed: **98** · new roles: **8**
 
 | Company | Role | Location | Family |
 |---|---|---|---|
-| Jabil | [Industrial Engineer III](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Florence-KY/Industrial-Engineer-III_J2476401) | Florence, KY | Industrial Engineer |
-| Gilead Sciences | [Manufacturing Engineer II](https://gilead.wd1.myworkdayjobs.com/gileadcareers/job/United-States---California---La-Verne/Manufacturing-Engineer-II_R0057414) | United States - California - La Verne | Manufacturing Engineer |
-| Rockwell Automation | [Manufacturing Engineer](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Ladysmith-Wisconsin-United-States/Manufacturing-Engineer_R26-9603) | Ladysmith, Wisconsin, United States | Manufacturing Engineer |
-| Becton, Dickinson and Company (BD) | [Senior Quality Engineer](https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-NE---Columbus-East/Senior-Quality-Engineer_R-563326) | USA NE - Columbus (East) | Quality Engineer |
-| Becton, Dickinson and Company (BD) | [Senior Packaging Engineer, R&D](https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-GA---Covington-BMD/Senior-Packaging-Engineer--R-D_R-562343) | USA GA - Covington BMD | Packaging Engineer |
+| Lear Corporation | [C&LP process engineer](https://jobs.lear.com/job/Kenitra-C&LP-process-engineer-14000/1469323633/) | Kenitra, MA, 14000 | Process Engineer |
+| Micron Technology | [CMP Process Development Engineer](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/CMP-Process-Development-Engineer_JR117484) | Boise, ID - Main Site | Process Engineer |
+| Micron Technology | [New College Grad - PCVD Process Engineer](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/New-College-Grad---PCVD-Process-Engineer_JR121680) | Boise, ID - ID1 | Process Engineer |
+| Micron Technology | [CMP Process Engineer](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/CMP-Process-Engineer_JR115196-1) | Boise, ID - ID1 | Process Engineer |
+| Regal Rexnord | [Quality Engineering Manager](https://regalrexnord.wd1.myworkdayjobs.com/Careers/job/Simi-Valley-California-United-States/Quality-Engineering-Manager_R26_06710) | Simi Valley, California, United States | Quality Engineer |
+| Takeda Pharmaceuticals | [QA manager, External Operations Manufacturing Quality Asia, Osaka Plant](https://jobs.takeda.com/job/juso-honmachi/qa-manager-external-operations-manufacturing-quality-asia-osaka-plant/1113/105050283152) |  | Quality Engineer |
+| Micron Technology | [Sr Equipment Supplier Quality Engineer](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/Sr-Equipment-Supplier-Quality-Engineer_JR120712) | Boise, ID - ID1 | Supplier Quality Engineer |
+| Flowserve | [Rotating Equipment Project Engineer](https://flowserve.wd1.myworkdayjobs.com/applied/job/West-Chicago-Illinois-US/Rotating-Equipment-Project-Engineer_R-22447) | West Chicago, Illinois US | Manufacturing Project Engineer |
