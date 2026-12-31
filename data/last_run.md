@@ -1,23 +1,30 @@
-## Job tracker run 2026-12-30T03:43:30+00:00
+## Job tracker run 2026-12-31T00:00:05+00:00
 
-Companies OK: **146** · failed: **104** · new roles: **17**
+Companies OK: **104** · failed: **146** · new roles: **24**
 
 | Company | Role | Location | Family |
 |---|---|---|---|
-| Collins Aerospace | [Continuous Improvement Lead, Industrial Engineering (Onsite)](https://careers.rtx.com/global/en/job/01895444) | largo, Florida, United States of America | Industrial Engineer |
-| RTX | [Continuous Improvement Lead, Industrial Engineering (Onsite)](https://careers.rtx.com/global/en/job/01895444) | largo, Florida, United States of America | Industrial Engineer |
-| Collins Aerospace | [Manufacturing Engineer II](https://careers.rtx.com/global/en/job/01893631) | goleta, California, United States of America | Manufacturing Engineer |
-| Collins Aerospace | [NPI Senior Supervisor, Manufacturing Engineering (Onsite - Puerto Rico)](https://careers.rtx.com/global/en/job/01895979) | santa isabel, Puerto Rico, United States of America | Manufacturing Engineer |
-| RTX | [Manufacturing Engineer II](https://careers.rtx.com/global/en/job/01893631) | goleta, California, United States of America | Manufacturing Engineer |
-| RTX | [NPI Senior Supervisor, Manufacturing Engineering (Onsite - Puerto Rico)](https://careers.rtx.com/global/en/job/01895979) | santa isabel, Puerto Rico, United States of America | Manufacturing Engineer |
-| Collins Aerospace | [Senior Additive Manufacturing Process Engineer](https://careers.rtx.com/global/en/job/01895405) | east hartford, Connecticut, United States of America | Process Engineer |
-| Collins Aerospace | [Coating Process Engineering Technical Lead](https://careers.rtx.com/global/en/job/01892703) | mckinney, Texas, United States of America | Process Engineer |
-| GlobalFoundries | [MTS Process Engineer - CVD](https://careers.gf.com/careers/job/563980770835391) | Essex Junction, Vermont, United States of America | Process Engineer |
-| RTX | [Senior Additive Manufacturing Process Engineer](https://careers.rtx.com/global/en/job/01895405) | east hartford, Connecticut, United States of America | Process Engineer |
-| RTX | [Coating Process Engineering Technical Lead](https://careers.rtx.com/global/en/job/01892703) | mckinney, Texas, United States of America | Process Engineer |
-| Smith+Nephew | [Process Engineer](https://smithnephew.wd5.myworkdayjobs.com/External/job/Memphis-TN/Process-Engineer_R92592) | Memphis, TN | Process Engineer |
-| Collins Aerospace | [Quality Engineer II (Onsite)](https://careers.rtx.com/global/en/job/01893229) | cedar rapids, Iowa, United States of America | Quality Engineer |
-| RTX | [Quality Engineer II (Onsite)](https://careers.rtx.com/global/en/job/01893229) | cedar rapids, Iowa, United States of America | Quality Engineer |
-| Collins Aerospace | [Program Supplier Quality Engineer II](https://careers.rtx.com/global/en/job/01893351) | tucson, Arizona, United States of America | Supplier Quality Engineer |
-| RTX | [Program Supplier Quality Engineer II](https://careers.rtx.com/global/en/job/01893351) | tucson, Arizona, United States of America | Supplier Quality Engineer |
-| Entegris | [Senior Project Engineer](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Rockrimmon-Colorado-Springs-CO/Senior-Project-Engineer_REQ-16591-1) | Rockrimmon, Colorado Springs, CO | Manufacturing Project Engineer |
+| Qualcomm | [Industrial Engineer, Staff](https://careers.qualcomm.com/careers/job/446723016625) | San Diego, California, United States of America | Industrial Engineer |
+| Chart Industries | [Manufacturing Engineer](https://jobs.chartindustries.com/job/Tulsa-Manufacturing-Engineer-OK-74115/1461882600/) | Tulsa, OK, United States, 74115 | Manufacturing Engineer |
+| Ford Motor Company | [Launch Manufacturing Engineer](https://www.careers.ford.com/en/job/dearborn/launch-manufacturing-engineer/48560/105253430752) | Dearborn, MI | Manufacturing Engineer |
+| Lockheed Martin | [AP Product Center Manufacturing Engineering Mgr - L5](https://lockheedmartin.eightfold.ai/careers/job/996476556120) | Orlando, FL; Grand Prairie, TX; Chelmsford, MA | Manufacturing Engineer |
+| Sanofi | [Quality Assurance Specialist (PQR/Continuous Improvement)](https://jobs.sanofi.com/en/job/swiftwater/quality-assurance-specialist-pqr-continuous-improvement/2649/48208292032) | Location: Swiftwater, Pennsylvania | Continuous Improvement Engineer |
+| L3Harris Technologies | [Quality Engineering Manager](https://careers.l3harris.com/en/job/san-diego/quality-engineering-manager/4832/105254959968) | San Diego, CA | Quality Engineer |
+| L3Harris Technologies | [Lead, Quality Engineering](https://careers.l3harris.com/en/job/canoga-park/lead-quality-engineering/4832/105256030384) | Canoga Park, CA | Quality Engineer |
+| L3Harris Technologies | [Senior Specialist, Supplier Quality Engineering](https://careers.l3harris.com/en/job/mason/senior-specialist-supplier-quality-engineering/4832/105251705344) | Mason, OH | Supplier Quality Engineer |
+| L3Harris Technologies | [Senior Specialist, Supplier Quality Engineering](https://careers.l3harris.com/en/job/mason/senior-specialist-supplier-quality-engineering/4832/105251705312) | Mason, OH | Supplier Quality Engineer |
+| ABB | [Senior Project Engineer](https://careers.abb/global/en/job/JR00042813) | Houston, Texas, United States of America | Manufacturing Project Engineer |
+| L3Harris Technologies | [Lead, Project Engineering](https://careers.l3harris.com/en/job/mason/lead-project-engineering/4832/105247370480) | Mason, OH | Manufacturing Project Engineer |
+| Lockheed Martin | [Project Engineer Stf - E4](https://lockheedmartin.eightfold.ai/careers/job/996478435764) | Westford, MA | Manufacturing Project Engineer |
+| Lockheed Martin | [Project Engineer Sr - E3](https://lockheedmartin.eightfold.ai/careers/job/996478496782) | Chelmsford, MA | Manufacturing Project Engineer |
+| Lockheed Martin | [Project Engineer Staff - E4](https://lockheedmartin.eightfold.ai/careers/job/996478696813) | Grand Prairie, TX | Manufacturing Project Engineer |
+| Lockheed Martin | [Project Engineer - E2](https://lockheedmartin.eightfold.ai/careers/job/996478498072) | Andover, MA | Manufacturing Project Engineer |
+| Lockheed Martin | [Project Engineer Sr - E3](https://lockheedmartin.eightfold.ai/careers/job/996478699927) | King of Prussia, PA | Manufacturing Project Engineer |
+| Lockheed Martin | [Project Engineer Sr Stf - E5](https://lockheedmartin.eightfold.ai/careers/job/996478758207) | Marietta, GA | Manufacturing Project Engineer |
+| Lockheed Martin | [Project Engineer - E2](https://lockheedmartin.eightfold.ai/careers/job/996478765435) | Englewood, CO | Manufacturing Project Engineer |
+| Lockheed Martin | [Project Engineer Sr Stf - E5](https://lockheedmartin.eightfold.ai/careers/job/996478441149) | Fort Worth, TX | Manufacturing Project Engineer |
+| Lockheed Martin | [Project Engineer - E2](https://lockheedmartin.eightfold.ai/careers/job/996478441460) | Titusville, FL | Manufacturing Project Engineer |
+| Lockheed Martin | [Project Engineer Staff](https://lockheedmartin.eightfold.ai/careers/job/996478771049) | Englewood, CO | Manufacturing Project Engineer |
+| Lockheed Martin | [Project Engineer Stf - E4](https://lockheedmartin.eightfold.ai/careers/job/996478699381) | Titusville, FL | Manufacturing Project Engineer |
+| Lockheed Martin | [Project Engineering Manager - L5](https://lockheedmartin.eightfold.ai/careers/job/996478604025) | Orlando, FL | Manufacturing Project Engineer |
+| Lockheed Martin | [Responsible Electronics Product Engineer IV, Hypersonics](https://lockheedmartin.eightfold.ai/careers/job/996476187929) | Littleton, CO | Product / DFM Engineer |
