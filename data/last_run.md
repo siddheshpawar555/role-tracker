@@ -1,11 +1,12 @@
-## Job tracker run 2027-01-01T04:00:43+00:00
+## Job tracker run 2027-01-01T21:00:20+00:00
 
-Companies OK: **109** · failed: **141** · new roles: **5**
+Companies OK: **139** · failed: **111** · new roles: **6**
 
 | Company | Role | Location | Family |
 |---|---|---|---|
-| Jabil | [Process Engineering Supervisor (m/f/d)](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Haegendorf/Process-Engineering-Supervisor--m-f-d-_J2475066) | Haegendorf | Process Engineer |
-| Jabil | [Process Engineer (m/f/d)](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Haegendorf/Process-Engineer_J2465125) | Haegendorf | Process Engineer |
-| Jabil | [Lean Six Sigma Team Leader (m/f/d)](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Mezzovico/Team-Leader-Six-Sigma_J2451447) | 2 Locations | Operational Excellence / Lean Engineer |
-| Jabil | [Supplier Quality Engineer II](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Santo-Domingo/Supplier-Quality-Engineer-II_J2475052) | Santo Domingo | Supplier Quality Engineer |
-| Corning Incorporated | [Rewards Operations Analyst](https://careers.corning.com/us/en/job/79539) | Corning, New York, United States, 14831 | Manufacturing Data / Operations Analyst |
+| Siemens USA | [Industrial Engineer -  Assembly](https://jobs.siemens.com/en_US/externaljobs/JobDetail/533647) | Fort Worth , Texas , United States of America | Industrial Engineer |
+| Entegris | [Engineer II, Quality Assurance Engineering](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Billerica-MA/Engineer-II--Quality-Assurance-Engineering_REQ-16460) | Billerica, MA | Quality Engineer |
+| Intel | [Transistor Reliability and Quality Engineer](https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Transistor-Reliability-and-Quality-Engineer_JR0290310) | US, Oregon, Hillsboro | Quality Engineer |
+| Jabil | [Manufacturing Quality Inspector II for all shifts](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Richardson-TX/Manufacturing-Quality-Inspector-II-for-all-shifts_J2458860) | Richardson, TX | Quality Engineer |
+| MKS Instruments | [Senior Manager, Project Engineering](https://mksinst.wd1.myworkdayjobs.com/MKSCareersAmericas/job/Irvine-CA/Senior-Manager--Project-Engineering_R25146) | Irvine, CA | Manufacturing Project Engineer |
+| NVIDIA | [NPI PCB Material Program Manager](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NPI-PCB-Material-Program-Manager_JR2030634-1) | US, CA, Santa Clara | Advanced Manufacturing / NPI Engineer |
